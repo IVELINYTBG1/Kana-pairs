@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two overlapping rounded squares: the "pair". -->
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M40,32 h20 a8,8 0 0 1 8,8 v20 a8,8 0 0 1 -8,8 h-20 a8,8 0 0 1 -8,-8 v-20 a8,8 0 0 1 8,-8 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,40 h20 a8,8 0 0 1 8,8 v20 a8,8 0 0 1 -8,8 h-20 a8,8 0 0 1 -8,-8 v-20 a8,8 0 0 1 8,-8 Z" />
+</vector>

@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+
+# module build outputs
+wear/build
+desktop/build
+desktop/.gradle
+desktop/.kotlin
+
+# packaged deliverables
+*.apk
+*.tar.gz
